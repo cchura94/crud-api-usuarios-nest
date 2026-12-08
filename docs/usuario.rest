@@ -1,0 +1,13 @@
+GET http://localhost:3000/usuario
+
+###
+POST http://localhost:3000/usuario
+ 
+###
+GET http://localhost:3000/usuario/7
+
+###
+PUT http://localhost:3000/usuario/5
+
+### Eliminar 
+DELETE http://localhost:3000/usuario/5
