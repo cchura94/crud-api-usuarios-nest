@@ -1,7 +1,14 @@
-GET http://localhost:3000/usuario
+GET http://localhost:3000/usuario?nombre=Cristian
 
-###
+### Guadar
 POST http://localhost:3000/usuario
+
+{
+    "nombre": "Carlos",
+    "correo": "carlos@mail.com",
+    "clave": "carlos54321"
+}
+
  
 ###
 GET http://localhost:3000/usuario/7
