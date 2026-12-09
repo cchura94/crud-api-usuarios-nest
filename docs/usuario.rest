@@ -2,6 +2,21 @@ GET http://localhost:3000/usuario?nombre=Cristian
 
 ### Guadar
 POST http://localhost:3000/usuario
+Content-Type: application/json
+
+{
+    "nombre": "Ana",
+    "correo": "ana@mail.com",
+    "clave": "ana54321"
+}
+
+ 
+###
+GET http://localhost:3000/usuario/4
+
+### modificar
+PUT http://localhost:3000/usuario/5
+Content-Type: application/json
 
 {
     "nombre": "Carlos",
@@ -9,12 +24,6 @@ POST http://localhost:3000/usuario
     "clave": "carlos54321"
 }
 
- 
-###
-GET http://localhost:3000/usuario/7
-
-###
-PUT http://localhost:3000/usuario/5
 
 ### Eliminar 
 DELETE http://localhost:3000/usuario/5
